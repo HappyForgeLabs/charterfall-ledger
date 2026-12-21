@@ -32,10 +32,12 @@ The genesis entry (seq 1) of this world has the entry_hash
 
     1236febd567e794e9d61fc99aed5ed56f8ff7590d3ea2da8ba61c98d9c46b97c
 
-It is the anchor (decision D25): the verifiers report `could_not_check` on any
-ledger file until you give them this value (or a checkpoint signed by the
-operator), because a file alone cannot show that it is the published history
-and not one rewritten from seq 1 or cut short.
+It pins the operator key (decision D25), and it is not enough alone: the
+verifiers report `could_not_check` ("key pinned, head not anchored") until a
+checkpoint signed by the operator also matches the ledger's last entry, because
+whoever holds the operator key can rewrite everything after seq 1 and sign it
+again. The checkpoint in `HEAD.json` is the one to pass, with the ledger that
+ends at its seq (the commands below do).
 
 ## Check it
 
