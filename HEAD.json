@@ -1,14 +1,14 @@
 {
-  "seq": 4722,
-  "entry_hash": "4b091cdedb764d245ef87098d01cd3fbb70fff32ad17f5453233cd300e3f39c5",
+  "seq": 5394,
+  "entry_hash": "abd234223a0e41a39303ec5a497113cd939266ff73594b8ff2881745045103c8",
   "chunk_size": 1200,
   "chunk_bytes": 800000,
   "genesis_hash": "1236febd567e794e9d61fc99aed5ed56f8ff7590d3ea2da8ba61c98d9c46b97c",
   "checkpoint": {
-    "seq": 4722,
-    "entry_hash": "4b091cdedb764d245ef87098d01cd3fbb70fff32ad17f5453233cd300e3f39c5",
-    "at": 1798686062539,
+    "seq": 5394,
+    "entry_hash": "abd234223a0e41a39303ec5a497113cd939266ff73594b8ff2881745045103c8",
+    "at": 1798772452063,
     "key_id": "op_d611da230e74f367d1e0",
-    "sig": "xxfVNg-o_ZBU7Q7JjPAtN-3TYpt4FWF265mHHAZF9RnnVAlqIzk2C8nuGCq3YfB1mgD_YXDO3VDrjc8no93KDg"
+    "sig": "o1MYFtoY6EcZUdo-kP5K9HNFp1ftENRDuK1iWUkbzrgj7qAMFFhoDtWW9yvUJDKwmWAnmA9ezxN8RR4Xk9YoBA"
   }
 }
